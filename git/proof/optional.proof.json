@@ -1,0 +1,25 @@
+{
+  "query": "can a release omit optional test fixtures",
+  "source": "cards/optional.md",
+  "object": "sha256-23e5541df55606df89072e12025fcb14796b9e5c4af465e7ceca4be3246efbdd",
+  "verify": {
+    "ok": true,
+    "version": "knolo-receipt-bundle-v1",
+    "type": "openclaw-knolo-query-v1",
+    "receiptId": "qr_45e610fecc294821a068b340",
+    "byteSha256": "da5060554ca47ef9c393928b5dd6fde1eca66b5900d3245d93f1766b98180e7a",
+    "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2",
+    "principal": "box:reader",
+    "redactedCaller": false,
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  "cite": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-6e3c864249ad18df7ecf1932465cf522b8c0d1be59f376f3d658661994022f16",
+    "pack": {
+      "byteSha256": "da5060554ca47ef9c393928b5dd6fde1eca66b5900d3245d93f1766b98180e7a",
+      "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2"
+    }
+  }
+}

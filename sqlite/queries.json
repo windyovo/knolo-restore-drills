@@ -1,0 +1,7 @@
+{
+  "stale": "why a healthy backup kept old inventory",
+  "match": "confirm the requested checkpoint after renewal",
+  "diverged": "why equal totals hide conflicting quantities",
+  "source": "detect a mirror from another depot",
+  "unknown": "when to pause an inconclusive restore"
+}

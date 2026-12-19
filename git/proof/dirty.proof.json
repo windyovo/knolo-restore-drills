@@ -1,0 +1,25 @@
+{
+  "query": "why did my uncommitted fix leave the archive unchanged",
+  "source": "cards/dirty.md",
+  "object": "sha256-48c59c3e773910755aeee3e11f1d8c219eb6ea968159ad4c12d24d4472e238a9",
+  "verify": {
+    "ok": true,
+    "version": "knolo-receipt-bundle-v1",
+    "type": "openclaw-knolo-query-v1",
+    "receiptId": "qr_4bf16de9f01149b982d15df7",
+    "byteSha256": "da5060554ca47ef9c393928b5dd6fde1eca66b5900d3245d93f1766b98180e7a",
+    "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2",
+    "principal": "box:reader",
+    "redactedCaller": false,
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  "cite": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-717ac73ed54c179b0fd38607caed6c385d84e86ae201e598e1d30e9ce0002e8d",
+    "pack": {
+      "byteSha256": "da5060554ca47ef9c393928b5dd6fde1eca66b5900d3245d93f1766b98180e7a",
+      "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2"
+    }
+  }
+}

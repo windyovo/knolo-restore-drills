@@ -1,0 +1,104 @@
+{
+  "format": "stock-restore-v1",
+  "witness": {
+    "source": "depot-A",
+    "revision": 42,
+    "rows": [
+      [
+        "bolt",
+        7
+      ],
+      [
+        "nut",
+        3
+      ]
+    ]
+  },
+  "copies": {
+    "held": {
+      "source": "depot-A",
+      "revision": 41,
+      "rows": [
+        [
+          "bolt",
+          3
+        ],
+        [
+          "nut",
+          7
+        ]
+      ],
+      "integrity_check": [
+        "ok"
+      ]
+    },
+    "writer": {
+      "source": "depot-A",
+      "revision": 42,
+      "rows": [
+        [
+          "bolt",
+          7
+        ],
+        [
+          "nut",
+          3
+        ]
+      ],
+      "integrity_check": [
+        "ok"
+      ]
+    },
+    "renewed": {
+      "source": "depot-A",
+      "revision": 42,
+      "rows": [
+        [
+          "bolt",
+          7
+        ],
+        [
+          "nut",
+          3
+        ]
+      ],
+      "integrity_check": [
+        "ok"
+      ]
+    },
+    "edited": {
+      "source": "depot-A",
+      "revision": 42,
+      "rows": [
+        [
+          "bolt",
+          5
+        ],
+        [
+          "nut",
+          5
+        ]
+      ],
+      "integrity_check": [
+        "ok"
+      ]
+    },
+    "mirror": {
+      "source": "depot-B",
+      "revision": 42,
+      "rows": [
+        [
+          "bolt",
+          7
+        ],
+        [
+          "nut",
+          3
+        ]
+      ],
+      "integrity_check": [
+        "ok"
+      ]
+    }
+  }
+}

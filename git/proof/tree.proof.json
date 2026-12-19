@@ -1,0 +1,25 @@
+{
+  "query": "why does the revision marker remain literal",
+  "source": "cards/tree.md",
+  "object": "sha256-bff42e2d7d2b61c837524cb80a86248a5d1c3bfdb5251ed850cd47a870e9f0ed",
+  "verify": {
+    "ok": true,
+    "version": "knolo-receipt-bundle-v1",
+    "type": "openclaw-knolo-query-v1",
+    "receiptId": "qr_a6af4bbae8ec418b8d94334e",
+    "byteSha256": "da5060554ca47ef9c393928b5dd6fde1eca66b5900d3245d93f1766b98180e7a",
+    "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2",
+    "principal": "box:reader",
+    "redactedCaller": false,
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  "cite": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-0f8cab63083c88ff23f68881de1f7e5074bbefd2101386760e4db9912d371c61",
+    "pack": {
+      "byteSha256": "da5060554ca47ef9c393928b5dd6fde1eca66b5900d3245d93f1766b98180e7a",
+      "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2"
+    }
+  }
+}

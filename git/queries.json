@@ -1,0 +1,7 @@
+{
+  "missing": "why is my tracked translation missing from the package",
+  "dirty": "why did my uncommitted fix leave the archive unchanged",
+  "override": "can identical commit identifiers ship different contents",
+  "optional": "can a release omit optional test fixtures",
+  "tree": "why does the revision marker remain literal"
+}

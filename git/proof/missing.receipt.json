@@ -1,0 +1,111 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "da5060554ca47ef9c393928b5dd6fde1eca66b5900d3245d93f1766b98180e7a",
+    "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": null,
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_f15c19e2288340c3b47554ef",
+    "createdAt": "2026-12-19T16:27:39.419Z",
+    "imageId": "files",
+    "byteSha256": "da5060554ca47ef9c393928b5dd6fde1eca66b5900d3245d93f1766b98180e7a",
+    "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2",
+    "caller": {
+      "agentId": "box",
+      "sessionId": "restore-drills"
+    },
+    "query": "why is my tracked translation missing from the package",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 5,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "tracked",
+              "phrase": false
+            },
+            {
+              "text": "translation",
+              "phrase": false
+            },
+            {
+              "text": "missing",
+              "phrase": false
+            },
+            {
+              "text": "package",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-94b284af2afa5b5d8c26d1f32809fb0588c0892a465513378c2cba250de2ad6d",
+      "hits": [
+        {
+          "objectId": "sha256-59338b005df0078f61743b46184b90f42c33843ffd265db4b35163ec9d7455e5",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-044971ce190da925fec333fa98279d1330f0099cb7332e7a4f907516caafb562"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-94b284af2afa5b5d8c26d1f32809fb0588c0892a465513378c2cba250de2ad6d",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-59338b005df0078f61743b46184b90f42c33843ffd265db4b35163ec9d7455e5",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-99f3fe43ce2267f2b247f46f3d2a235e5b45556cea7e0e8263bd0ef6c3cdddbe"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-59338b005df0078f61743b46184b90f42c33843ffd265db4b35163ec9d7455e5",
+        "start": 0,
+        "end": 633
+      }
+    ],
+    "recordDigest": "sha256-f7f75f24402a3da9aac694366631d04c7e7606661a4ce18a42711f5f91e950b4"
+  }
+}

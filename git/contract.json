@@ -1,0 +1,5 @@
+{
+  "required": ["ticket.txt", "labels/en.json"],
+  "optional": ["tests/sample.json"],
+  "stamp": "REVISION"
+}

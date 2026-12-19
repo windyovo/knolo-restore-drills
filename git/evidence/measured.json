@@ -1,0 +1,88 @@
+{
+  "cases": [
+    {
+      "id": "broken",
+      "source_test": "PASS",
+      "target": "commit",
+      "worktree_attributes": false,
+      "expected_commit": "16d618e3f43f93c77e114c5446a00fcffe969118",
+      "result": {
+        "status": "FAIL",
+        "missing": [
+          "labels/en.json"
+        ],
+        "optional_absent": [
+          "tests/sample.json"
+        ],
+        "stamp": "match",
+        "comment": "match"
+      }
+    },
+    {
+      "id": "dirty",
+      "source_test": "PASS",
+      "target": "commit",
+      "worktree_attributes": false,
+      "expected_commit": "16d618e3f43f93c77e114c5446a00fcffe969118",
+      "result": {
+        "status": "FAIL",
+        "missing": [
+          "labels/en.json"
+        ],
+        "optional_absent": [
+          "tests/sample.json"
+        ],
+        "stamp": "match",
+        "comment": "match"
+      }
+    },
+    {
+      "id": "override",
+      "source_test": "PASS",
+      "target": "commit",
+      "worktree_attributes": true,
+      "expected_commit": "16d618e3f43f93c77e114c5446a00fcffe969118",
+      "result": {
+        "status": "PASS",
+        "missing": [],
+        "optional_absent": [
+          "tests/sample.json"
+        ],
+        "stamp": "match",
+        "comment": "match"
+      }
+    },
+    {
+      "id": "fixed",
+      "source_test": "PASS",
+      "target": "commit",
+      "worktree_attributes": false,
+      "expected_commit": "5a805a0c18b4322be679216b90428a274120205d",
+      "result": {
+        "status": "PASS",
+        "missing": [],
+        "optional_absent": [
+          "tests/sample.json"
+        ],
+        "stamp": "match",
+        "comment": "match"
+      }
+    },
+    {
+      "id": "tree",
+      "source_test": "PASS",
+      "target": "tree",
+      "worktree_attributes": false,
+      "expected_commit": "5a805a0c18b4322be679216b90428a274120205d",
+      "result": {
+        "status": "FAIL",
+        "missing": [],
+        "optional_absent": [
+          "tests/sample.json"
+        ],
+        "stamp": "literal",
+        "comment": "absent"
+      }
+    }
+  ]
+}

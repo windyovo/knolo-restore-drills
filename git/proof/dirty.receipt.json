@@ -1,0 +1,119 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "da5060554ca47ef9c393928b5dd6fde1eca66b5900d3245d93f1766b98180e7a",
+    "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": null,
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_4bf16de9f01149b982d15df7",
+    "createdAt": "2026-12-19T16:27:39.783Z",
+    "imageId": "files",
+    "byteSha256": "da5060554ca47ef9c393928b5dd6fde1eca66b5900d3245d93f1766b98180e7a",
+    "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2",
+    "caller": {
+      "agentId": "box",
+      "sessionId": "restore-drills"
+    },
+    "query": "why did my uncommitted fix leave the archive unchanged",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 3,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "did",
+              "phrase": false
+            },
+            {
+              "text": "uncommitted",
+              "phrase": false
+            },
+            {
+              "text": "fix",
+              "phrase": false
+            },
+            {
+              "text": "leave",
+              "phrase": false
+            },
+            {
+              "text": "archive",
+              "phrase": false
+            },
+            {
+              "text": "unchanged",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-65320a15ba1bb2f786504363386898cc6c859bb83e220d5cdec551ea1c0fcaca",
+      "hits": [
+        {
+          "objectId": "sha256-48c59c3e773910755aeee3e11f1d8c219eb6ea968159ad4c12d24d4472e238a9",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-5426b75860dcdecc3bf3312c83b6d723de5f21043736da63caf188d53bc6ebcc"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-65320a15ba1bb2f786504363386898cc6c859bb83e220d5cdec551ea1c0fcaca",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-48c59c3e773910755aeee3e11f1d8c219eb6ea968159ad4c12d24d4472e238a9",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-5af2a08c8e551a15f98f25a65705978821d578aea66c07c1d09cf9d5ed00c687"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-48c59c3e773910755aeee3e11f1d8c219eb6ea968159ad4c12d24d4472e238a9",
+        "start": 0,
+        "end": 554
+      }
+    ],
+    "recordDigest": "sha256-b905da4a23b7d50530ff8d58f4b1cb27415aaa6c13b1120311c12dfda7174fcd"
+  }
+}

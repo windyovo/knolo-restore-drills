@@ -1,0 +1,25 @@
+{
+  "query": "why a healthy backup kept old inventory",
+  "source": "cards/stale.md",
+  "object": "sha256-73fc0dc0058363af2e7d4e64f0ac5c0d0d452dc0e40b33644b42656a99f4db69",
+  "verify": {
+    "ok": true,
+    "version": "knolo-receipt-bundle-v1",
+    "type": "openclaw-knolo-query-v1",
+    "receiptId": "qr_5c01dfc967a74a2ba6bfca0e",
+    "byteSha256": "f215d39885356d2bf6d99feec79e1b77b7333ac7650d7b026f685ab810ab1ad6",
+    "stateRoot": "sha256-a09e71b1f2439a1444de4d5b66b697e3d8b3c3ccaaaf03f87a9b704816478c1d",
+    "principal": "box:reader",
+    "redactedCaller": false,
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  "cite": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-60d16e7caa80182b47aa21e7417b9fa4ff50cfb87d24ab462793ba420d2214d2",
+    "pack": {
+      "byteSha256": "f215d39885356d2bf6d99feec79e1b77b7333ac7650d7b026f685ab810ab1ad6",
+      "stateRoot": "sha256-a09e71b1f2439a1444de4d5b66b697e3d8b3c3ccaaaf03f87a9b704816478c1d"
+    }
+  }
+}

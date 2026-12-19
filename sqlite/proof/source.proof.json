@@ -1,0 +1,25 @@
+{
+  "query": "detect a mirror from another depot",
+  "source": "cards/source.md",
+  "object": "sha256-0ebb2b9d034191d8989e93cb88d8d57a98025fa2b9294d80ec1e8b461923e37d",
+  "verify": {
+    "ok": true,
+    "version": "knolo-receipt-bundle-v1",
+    "type": "openclaw-knolo-query-v1",
+    "receiptId": "qr_3b4f750b00a64d05a8f6ab5b",
+    "byteSha256": "f215d39885356d2bf6d99feec79e1b77b7333ac7650d7b026f685ab810ab1ad6",
+    "stateRoot": "sha256-a09e71b1f2439a1444de4d5b66b697e3d8b3c3ccaaaf03f87a9b704816478c1d",
+    "principal": "box:reader",
+    "redactedCaller": false,
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  "cite": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-4f42927deeec13d0e6233d6674702594efd2e67970741e0e75906267e8f623de",
+    "pack": {
+      "byteSha256": "f215d39885356d2bf6d99feec79e1b77b7333ac7650d7b026f685ab810ab1ad6",
+      "stateRoot": "sha256-a09e71b1f2439a1444de4d5b66b697e3d8b3c3ccaaaf03f87a9b704816478c1d"
+    }
+  }
+}

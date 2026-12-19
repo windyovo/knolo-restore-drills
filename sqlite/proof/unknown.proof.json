@@ -1,0 +1,25 @@
+{
+  "query": "when to pause an inconclusive restore",
+  "source": "cards/unknown.md",
+  "object": "sha256-f1aff72c09e9e7a3b99b29952a7a5585079d2ac30009a26bd3cecd68b9597cb2",
+  "verify": {
+    "ok": true,
+    "version": "knolo-receipt-bundle-v1",
+    "type": "openclaw-knolo-query-v1",
+    "receiptId": "qr_a588d508e1a243eea5d49f62",
+    "byteSha256": "f215d39885356d2bf6d99feec79e1b77b7333ac7650d7b026f685ab810ab1ad6",
+    "stateRoot": "sha256-a09e71b1f2439a1444de4d5b66b697e3d8b3c3ccaaaf03f87a9b704816478c1d",
+    "principal": "box:reader",
+    "redactedCaller": false,
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  "cite": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-e24fa52c2a8b9b1d27e7817cf76afff29d473d0ac86b3dddf75998a09674f595",
+    "pack": {
+      "byteSha256": "f215d39885356d2bf6d99feec79e1b77b7333ac7650d7b026f685ab810ab1ad6",
+      "stateRoot": "sha256-a09e71b1f2439a1444de4d5b66b697e3d8b3c3ccaaaf03f87a9b704816478c1d"
+    }
+  }
+}

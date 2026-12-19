@@ -1,0 +1,25 @@
+{
+  "query": "can identical commit identifiers ship different contents",
+  "source": "cards/override.md",
+  "object": "sha256-6116a46b4e8f8f88dd5e2695141e5a6ba90d75ab51ff303579ef672c393c323b",
+  "verify": {
+    "ok": true,
+    "version": "knolo-receipt-bundle-v1",
+    "type": "openclaw-knolo-query-v1",
+    "receiptId": "qr_29649e54421d4ad7887af941",
+    "byteSha256": "da5060554ca47ef9c393928b5dd6fde1eca66b5900d3245d93f1766b98180e7a",
+    "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2",
+    "principal": "box:reader",
+    "redactedCaller": false,
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  "cite": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-699f987285c81dfde624e6135aef8366fa840bcbb50772f65559ac81a14f4f6d",
+    "pack": {
+      "byteSha256": "da5060554ca47ef9c393928b5dd6fde1eca66b5900d3245d93f1766b98180e7a",
+      "stateRoot": "sha256-5287513461dfe233e682a086bf7f6201f30650fe4f7b4f36073a5e9f44f406c2"
+    }
+  }
+}

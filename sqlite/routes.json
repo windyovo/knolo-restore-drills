@@ -1,0 +1,9 @@
+{
+  "STALE": "stale",
+  "MATCH": "match",
+  "DIVERGED": "diverged",
+  "WRONG_SOURCE": "source",
+  "UNKNOWN": "unknown",
+  "AHEAD": "unknown",
+  "DAMAGED": "unknown"
+}

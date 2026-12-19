@@ -1,0 +1,11 @@
+Knolo Restore Drills
+
+The replay harness, npm dependency declarations and Git file settings
+are adapted from windyovo/knolo-slot-lab, licensed under Apache-2.0.
+https://github.com/windyovo/knolo-slot-lab/tree/7c58bbbdceb94a44d34841d50ef80c49410406c1
+
+Changes include support for two independent restore drills, fresh lab
+measurements, evidence-guided query order, extra digest checks, per-drill
+receipt exports, a new package name and LF checkout settings.
+This distribution does not include the original experiment's cards,
+measurements or receipts. The Apache License is included in LICENSE.
