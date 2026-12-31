@@ -1,0 +1,3 @@
+# Does every timed out click mean an overlay intercepted input?
+
+No. In the locked control there is a native disabled button, no floating notice, and the booking status never changes. In the missing control the selector matches no button at all. Both normal clicks time out, like the covered Thursday control, but the three causes demand different next checks. For a disabled target inspect the eligibility state. For an absent target check the selected window and rendering contract. For a present enabled target check which element owns the sampled point. Do not classify a timeout using its duration or text alone. A read-only attribute on an input is not equivalent to a disabled button.

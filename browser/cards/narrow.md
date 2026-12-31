@@ -1,0 +1,3 @@
+# Can a narrower viewport restore the booking action?
+
+On the Thursday fixture the notice overlaps the button at 1100×700. At 390×700 it stays visible but the media query puts it into normal flow below the board; the click now reaches the slot and the booking is recorded. With the notice dismissed both widths work. Do not assume smaller screens always obstruct more controls, or treat a mobile-only pass as a desktop fix. Compare at the same date and height, record pointer ownership and confirm a user-visible result. This probe samples only two widths; zoom, other breakpoints, fonts, or nested scrolling containers are not covered.

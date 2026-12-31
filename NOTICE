@@ -7,5 +7,6 @@ https://github.com/windyovo/knolo-slot-lab/tree/7c58bbbdceb94a44d34841d50ef80c49
 Changes include support for two independent restore drills, fresh lab
 measurements, evidence-guided query order, extra digest checks, per-drill
 receipt exports, a new package name and LF checkout settings.
+The optional third drill adds a synthetic calendar, a center-hit probe, ten Chromium controls and five evidence cards.
 This distribution does not include the original experiment's cards,
 measurements or receipts. The Apache License is included in LICENSE.

@@ -1,0 +1,25 @@
+{
+  "query": "does every timed out click mean an overlay intercepted input",
+  "source": "cards/controls.md",
+  "object": "sha256-46eca717749dbd9db9787419c3142e267ac6067fc1cb91ce43a580835dcb9a5d",
+  "verify": {
+    "ok": true,
+    "version": "knolo-receipt-bundle-v1",
+    "type": "openclaw-knolo-query-v1",
+    "receiptId": "qr_dc6770f964f54e85985b2a96",
+    "byteSha256": "c41bc21665cbacc172cc048fddee0679bbc7804b8cb619c13ef1a984636be4f7",
+    "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e",
+    "principal": "box:reader",
+    "redactedCaller": false,
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  "cite": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-bdc0459a0bb37134b005a0556352801f347c63d930f396ac880c55a5e011f5a0",
+    "pack": {
+      "byteSha256": "c41bc21665cbacc172cc048fddee0679bbc7804b8cb619c13ef1a984636be4f7",
+      "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e"
+    }
+  }
+}

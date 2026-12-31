@@ -1,0 +1,119 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "c41bc21665cbacc172cc048fddee0679bbc7804b8cb619c13ef1a984636be4f7",
+    "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": null,
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_35edc9e7e00545508de6624c",
+    "createdAt": "2026-12-31T17:29:10.421Z",
+    "imageId": "files",
+    "byteSha256": "c41bc21665cbacc172cc048fddee0679bbc7804b8cb619c13ef1a984636be4f7",
+    "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e",
+    "caller": {
+      "agentId": "box",
+      "sessionId": "restore-drills"
+    },
+    "query": "why can an unchanged calendar fail on thursday but pass on wednesday",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 15,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "unchanged",
+              "phrase": false
+            },
+            {
+              "text": "calendar",
+              "phrase": false
+            },
+            {
+              "text": "fail",
+              "phrase": false
+            },
+            {
+              "text": "thursday",
+              "phrase": false
+            },
+            {
+              "text": "pass",
+              "phrase": false
+            },
+            {
+              "text": "wednesday",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-229b466e9fdd88be90594d6dca118d8328b4731750942cea57684afcfd7adef8",
+      "hits": [
+        {
+          "objectId": "sha256-4e9e44a9931cbed0198da5971f95c24eda6f984dfe9c219cd42332b7bea6673b",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-47537f19d80b396a9783718d7532e75661cc7d6eabe2cc1810851fe26ab136c3"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-229b466e9fdd88be90594d6dca118d8328b4731750942cea57684afcfd7adef8",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-4e9e44a9931cbed0198da5971f95c24eda6f984dfe9c219cd42332b7bea6673b",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-251a9addfaf21ad5c3450d9e60bdbddb9f8e91882593e1a8c529f9e789079830"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-4e9e44a9931cbed0198da5971f95c24eda6f984dfe9c219cd42332b7bea6673b",
+        "start": 0,
+        "end": 829
+      }
+    ],
+    "recordDigest": "sha256-9b70fcd0e141274e649a46a72d73f6f9c5f6a8909659e5345330f2b84a066083"
+  }
+}

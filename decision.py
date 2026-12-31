@@ -1,4 +1,4 @@
-"""Choose troubleshooting questions using observations from the two fixed drills."""
+"""Choose troubleshooting questions using observations from the fixed drills."""
 import json
 from pathlib import Path
 
@@ -52,8 +52,35 @@ def archive_routes(measured):
             raise ValueError("Unrecognized archive evidence for " + name)
 
 
+def browser_routes(measured):
+    """Ask questions only when the new observed cells support each contrast."""
+    cases = {case["id"]: case for case in measured["cases"]}
+    def get(case, key):
+        return cases[case][key]
+    def booked(case, day):
+        return (get(case, "click") == "delivered" and
+                get(case, "result") == "Booked " + day)
+    if (booked("wed-desktop", "Wed") and get("thu-desktop", "kind") == "intercepted"
+            and get("thu-desktop", "noticeOwnsHit") is True):
+        yield "wed vs thu", "date changes target column", "weekday"
+    if (get("thu-desktop", "click") == "timed-out" and booked("thu-dismissed", "Thu")
+            and booked("wed-desktop", "Wed") and booked("wed-dismissed", "Wed")):
+        yield "before/after dismissal", "same slot regains input", "dismiss"
+    if (get("thu-narrow", "panel") and booked("thu-narrow", "Thu")
+            and get("thu-desktop", "kind") == "intercepted" and booked("thu-dismissed", "Thu")
+            and booked("thu-narrow-dismissed", "Thu")):
+        yield "narrow vs desktop", "visible notice changes position", "narrow"
+    if all(get(c, "click") == "timed-out" and get(c, "result") == "Not booked"
+           and get(c, "kind") == k for c, k in [("locked", "disabled"), ("missing", "absent"),
+                                                  ("thu-desktop", "intercepted")]):
+        yield "three timeouts", "absent, disabled and intercepted are different", "controls"
+    passed = [c for c in cases.values() if c["click"] == "delivered"]
+    if len(passed) == 7 and all(c["relation"] == "descendant" for c in passed):
+        yield "all seven successful clicks", "child of button is not a foreign blocker", "descendant"
+
+
 def consult(name, measured, questions):
-    routes = {"sqlite": inventory_routes, "git": archive_routes}
+    routes = {"sqlite": inventory_routes, "git": archive_routes, "browser": browser_routes}
     selected = {}
     for case, reason, card in routes[name](measured):
         print(f"  {case} -> {reason} -> {name}/cards/{card}.md")

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Harbor booking board · hit-test drill</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.45 system-ui,sans-serif;color:#163341;background:#f4f6f3;margin:0}
+main{max-width:960px;margin:0 auto;padding:22px 16px}header small{letter-spacing:.1em;color:#39645f}h1{margin:4px 0}.intro{max-width:62ch}.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid #78958c;border-radius:8px;overflow:hidden;background:white}.day{min-height:120px;border-right:1px dashed #bdcec7;padding:4px;text-align:center}.day:last-child{border:0}.day b{display:block;margin:10px 0}
+#slot{width:100%;min-height:44px;padding:0;border:0;border-radius:6px;background:#125e52;color:white;cursor:pointer}#slot span{display:grid;place-items:center;min-height:44px}#slot:disabled{background:#687873;cursor:not-allowed}
+.board{position:relative}.notice{position:absolute;left:47%;right:1%;top:39px;height:75px;z-index:1;background:#f4dfa8;color:#382d13;border:1px solid #836e3e;border-radius:6px;padding:5px 8px;display:flex;align-items:center;justify-content:space-between;gap:6px}.notice button{cursor:pointer}.notice[hidden]{display:none}.status{font-weight:bold}
+@media(max-width:600px){.notice{position:static;margin:8px 0;height:auto}.day{padding:1px;min-height:95px}.day b{font-size:11px}#slot{font-size:11px}}
+</style>
+<main><header><small>HARBOR · SYNTHETIC TRAINING FIXTURE</small><h1>Dispatch board</h1></header><p class="intro">One inspection window appears on the current UTC weekday. Try booking it with and without the handover notice. No requests are sent.</p>
+<div class="board"><div class="week" aria-label="Week" id="week"></div><aside class="notice" id="notice"><strong>Shift handover in progress</strong><button id="dismiss">Dismiss notice</button></aside></div>
+<p class="status" id="result" aria-live="polite">Not booked</p><p>Scenario: <span id="stamp"></span></p></main>
+<script>
+const qs=new URLSearchParams(location.search), weekday=(new Date().getUTCDay()+6)%7;
+const names=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+document.getElementById('stamp').textContent=names[weekday]+' (UTC)';
+for(const [i,name] of names.entries()){
+ const day=document.createElement('section');day.className='day';day.dataset.day=name;
+ const label=document.createElement('b');label.textContent=name;day.append(label);
+ if(i===weekday && !qs.has('empty')){
+  const slot=document.createElement('button');slot.id='slot';slot.disabled=qs.has('locked');
+  const glyph=document.createElement('span');glyph.id='slot-label';glyph.textContent='Book';slot.append(glyph);
+  slot.addEventListener('click',()=>{document.querySelector('#result').textContent='Booked '+name;});day.append(slot);
+ }
+ document.getElementById('week').append(day);
+}
+document.getElementById('dismiss').onclick=()=>{document.getElementById('notice').hidden=true;};
+</script></html>

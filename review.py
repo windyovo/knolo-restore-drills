@@ -21,7 +21,7 @@ MODULES = HERE / "node_modules/@knolo"
 CLI = MODULES / "cli/bin/knolo.mjs"
 BOX = MODULES / "box/bin/knolo-box.mjs"
 MCP = MODULES / "mcp/bin/knolo-mcp.mjs"
-DRILLS = ("sqlite", "git")
+DRILLS = ("sqlite", "git", "browser")
 
 
 def check(condition, msg):
@@ -65,7 +65,7 @@ def repeat_lab(project, temp):
 
 
 def extra_digests(project, output):
-    rules = {"sqlite": "routes.json", "git": "contract.json"}[project.name]
+    rules = {"sqlite": "routes.json", "git": "contract.json", "browser": "probe.js"}[project.name]
     return {
         "measurementsSha256": digest(project / "evidence/measured.json"),
         "queriesSha256": digest(project / "queries.json"),
@@ -229,7 +229,7 @@ def review(name, parent):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("drill", nargs="?", choices=DRILLS,
-                        help="run just one drill (default: both)")
+                        help="run one drill (default: the original two; browser requires an optional npm install)")
     parser.add_argument("--build", type=Path, help="export under a new parent, one folder per drill")
     args = parser.parse_args()
     parent = args.build.resolve() if args.build else None
@@ -237,7 +237,7 @@ def main():
         if parent.exists():
             parser.error("--build needs a new output directory")
         parent.mkdir(parents=True)
-    for name in ([args.drill] if args.drill else DRILLS):
+    for name in ([args.drill] if args.drill else DRILLS[:2]):
         review(name, parent)
 
 

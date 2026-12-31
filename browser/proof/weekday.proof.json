@@ -1,0 +1,25 @@
+{
+  "query": "why can an unchanged calendar fail on thursday but pass on wednesday",
+  "source": "cards/weekday.md",
+  "object": "sha256-4e9e44a9931cbed0198da5971f95c24eda6f984dfe9c219cd42332b7bea6673b",
+  "verify": {
+    "ok": true,
+    "version": "knolo-receipt-bundle-v1",
+    "type": "openclaw-knolo-query-v1",
+    "receiptId": "qr_35edc9e7e00545508de6624c",
+    "byteSha256": "c41bc21665cbacc172cc048fddee0679bbc7804b8cb619c13ef1a984636be4f7",
+    "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e",
+    "principal": "box:reader",
+    "redactedCaller": false,
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  "cite": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-29403e6db1a1b28e98eac6eeba8e26bd4fe786b6f5eaf9d0232093814fc761f3",
+    "pack": {
+      "byteSha256": "c41bc21665cbacc172cc048fddee0679bbc7804b8cb619c13ef1a984636be4f7",
+      "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e"
+    }
+  }
+}

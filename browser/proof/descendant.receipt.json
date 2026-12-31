@@ -1,0 +1,123 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "c41bc21665cbacc172cc048fddee0679bbc7804b8cb619c13ef1a984636be4f7",
+    "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": null,
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_1d22bd05fe4b4204b02c23d0",
+    "createdAt": "2026-12-31T17:29:13.476Z",
+    "imageId": "files",
+    "byteSha256": "c41bc21665cbacc172cc048fddee0679bbc7804b8cb619c13ef1a984636be4f7",
+    "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e",
+    "caller": {
+      "agentId": "box",
+      "sessionId": "restore-drills"
+    },
+    "query": "does a descendant at the center count as a foreign pointer target",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 4,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 1,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "does",
+              "phrase": false
+            },
+            {
+              "text": "descendant",
+              "phrase": false
+            },
+            {
+              "text": "center",
+              "phrase": false
+            },
+            {
+              "text": "count",
+              "phrase": false
+            },
+            {
+              "text": "foreign",
+              "phrase": false
+            },
+            {
+              "text": "pointer",
+              "phrase": false
+            },
+            {
+              "text": "target",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-b7f038c270e09d90fcbc121857f9f0d4bea20ad28427fc0f829c78f323ce1a57",
+      "hits": [
+        {
+          "objectId": "sha256-4ed5f0a19e6f49051f444d14069d05b1fbaafe3b3dae4955ac2e701d368fe16b",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-ec8a371541636d654836fc94b2d307a9029ed9de46cfa84e41d0cf00939a107e"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-b7f038c270e09d90fcbc121857f9f0d4bea20ad28427fc0f829c78f323ce1a57",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-4ed5f0a19e6f49051f444d14069d05b1fbaafe3b3dae4955ac2e701d368fe16b",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-fa751dabb65b500161cee622c42c411e77ea7ff388c526e2e3e7d289d890f7be"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-4ed5f0a19e6f49051f444d14069d05b1fbaafe3b3dae4955ac2e701d368fe16b",
+        "start": 0,
+        "end": 804
+      }
+    ],
+    "recordDigest": "sha256-7ab49c3c282db75db70aae2f09b274faded84baa393d663d3b8f7d2a3419a6ba"
+  }
+}

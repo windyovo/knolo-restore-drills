@@ -1,0 +1,3 @@
+# What comparison isolates a floating handover notice?
+
+On Thursday at 1100×700 the original click times out. Keep the slot, date, viewport and fixture unchanged and dismiss the notice using its own button. The center hit returns to the slot label and a normal click changes the result to Booked Thu. Wednesday is the negative control: dismissing the same notice does not change success there. This is evidence for interception at this geometry, not evidence that users should dismiss a panel or that a forced click would fix the interface. Decide whether to reserve space for the notice, move it, or close it as part of the intended flow; then test the actual user path.

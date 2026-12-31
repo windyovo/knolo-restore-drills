@@ -1,0 +1,3 @@
+# Does a descendant at the center count as a foreign pointer target?
+
+The button contains a styled span. In all seven successful cases the first hit at the button's center was that descendant, not the button element itself. A strict element-identity comparison would mark every one of those as an obstruction. Count the button or one of its descendants as a candidate in this same-document fixture, and then fire an ordinary click and check that the handler recorded the correct weekday. A center-only probe is not a complete browser actionability oracle: clipping, transforms, overlay edges, shadow DOM, iframes, late layout changes, keyboard access and disabled semantics require separate observation. A passing probe does not replace a real interaction.

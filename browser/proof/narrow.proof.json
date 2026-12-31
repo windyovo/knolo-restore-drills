@@ -1,0 +1,25 @@
+{
+  "query": "can a narrower viewport restore the booking action",
+  "source": "cards/narrow.md",
+  "object": "sha256-0b335a88a80c4042a1f44e82a0be0c3af444d1aa7074e36c1fc6a7c3b03ea2cb",
+  "verify": {
+    "ok": true,
+    "version": "knolo-receipt-bundle-v1",
+    "type": "openclaw-knolo-query-v1",
+    "receiptId": "qr_927b9b92372f469a82c3efac",
+    "byteSha256": "c41bc21665cbacc172cc048fddee0679bbc7804b8cb619c13ef1a984636be4f7",
+    "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e",
+    "principal": "box:reader",
+    "redactedCaller": false,
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  "cite": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-2dbbf9766e7532bb5b20049ed9ab7854f1816bfe1e972fe8adb7ca642af97dbd",
+    "pack": {
+      "byteSha256": "c41bc21665cbacc172cc048fddee0679bbc7804b8cb619c13ef1a984636be4f7",
+      "stateRoot": "sha256-7bec97b080e8100f693c314ae6db699c6e523acd8e1d03fb3793fcd12db55c4e"
+    }
+  }
+}
